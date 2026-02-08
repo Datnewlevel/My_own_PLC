@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=D_OUT10 Pin=U1-32
+Removed Pin From Net: NetName=D_OUT9 Pin=U1-33
+Removed Pin From Net: NetName=D_OUT8 Pin=U1-34
+Removed Pin From Net: NetName=D_OUT7 Pin=U1-35
+Removed Pin From Net: NetName=D_OUT6 Pin=U1-36
+Removed Pin From Net: NetName=D_OUT5 Pin=U1-37
+Removed Pin From Net: NetName=D_OUT4 Pin=U1-38
+Removed Pin From Net: NetName=D_OUT3 Pin=U1-39
+Removed Pin From Net: NetName=D_OUT2 Pin=U1-40
+Removed Pin From Net: NetName=D_OUT1 Pin=U1-41
+Change Component Designator: OldDesignator=BOOT NewDesignator=BT1
+Change Component Designator: OldDesignator=RESET NewDesignator=BT3
+Added Pin To Net: NetName=D_OUT10 Pin=U1-56
+Added Pin To Net: NetName=D_OUT9 Pin=U1-57
+Added Pin To Net: NetName=D_OUT8 Pin=U1-58
+Added Pin To Net: NetName=D_OUT7 Pin=U1-59
+Added Pin To Net: NetName=D_OUT6 Pin=U1-60
+Added Pin To Net: NetName=D_OUT5 Pin=U1-61
+Added Pin To Net: NetName=D_OUT4 Pin=U1-62
+Added Pin To Net: NetName=D_OUT3 Pin=U1-63
+Added Pin To Net: NetName=D_OUT2 Pin=U1-64
+Added Pin To Net: NetName=D_OUT1 Pin=U1-65
