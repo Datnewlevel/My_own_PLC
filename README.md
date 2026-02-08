@@ -4,6 +4,8 @@ A custom-designed PLC (Programmable Logic Controller) based on **STM32F107VCT6**
 
 This project was designed using **Altium Designer** for schematic capture and PCB layout.
 
+**Documentation:** [Download PDF](Picture/My_own_PLC.pdf)
+
 ## Key Features
 
 ### Communication Interfaces
